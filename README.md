@@ -2,31 +2,42 @@
 
 A curated collection of reusable [Agent Skills](https://agentskills.io/) for software engineering and game development. Each skill packages task-specific instructions, references and, where useful, executable verification helpers. Install only what a project needs.
 
+## Credits and upstream projects
+
+This toolbox is a curated distribution, not the original author of the third-party skills. Credit for the imported Godot instructions, examples and verification helpers belongs to their upstream maintainers and contributors.
+
+| Original project | Author / contributors | Included skills | License |
+| --- | --- | --- | --- |
+| [EL4CTEO/godot-skills](https://github.com/EL4CTEO/godot-skills) | [EL4CTEO](https://github.com/EL4CTEO) and [contributors](https://github.com/EL4CTEO/godot-skills/graphs/contributors) | 16 Godot skills, including bundled scripts and references | [MIT](licenses/EL4CTEO-godot-skills.txt) |
+| [toolbox-skills](https://github.com/deprycated/toolbox-skills) | [deprycated](https://github.com/deprycated) | Toolbox-authored `godot-code-review` and integration | See licensing below |
+
+The imported collection is pinned to [`f70997e`](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283). Please visit the original repository for the full collection, upstream updates and issue reporting.
+
 ## Skill catalog
 
 ### Godot
 
 Godot 4.x game development, with the imported technical collection targeting **Godot 4.7+** (upstream baseline 4.7.2). Includes GDScript, C#, 2D, 3D, mobile and automated verification.
 
-| Skill | Purpose |
-| --- | --- |
-| [godot-core](skills/godot-core/SKILL.md) | Engine version, API lookup, project inspection, scene edits and smoke runs |
-| [godot-architecture](skills/godot-architecture/SKILL.md) | Scene composition, resources, state machines and persistence |
-| [godot-gdscript](skills/godot-gdscript/SKILL.md) | Typed GDScript and parser checks |
-| [godot-csharp](skills/godot-csharp/SKILL.md) | C#/.NET integration and builds |
-| [godot-testing-debug](skills/godot-testing-debug/SKILL.md) | Automated tests, diagnostics and debugging |
-| [godot-code-review](skills/godot-code-review/SKILL.md) | Evidence-based review of correctness, architecture and runtime risks |
-| [godot-ui](skills/godot-ui/SKILL.md) | Control nodes, containers, themes and responsive layout |
-| [godot-input](skills/godot-input/SKILL.md) | Input actions, touch and controllers |
-| [godot-2d](skills/godot-2d/SKILL.md) | 2D scenes, tilemaps and cameras |
-| [godot-3d-gameplay](skills/godot-3d-gameplay/SKILL.md) | 3D controllers, cameras and level structure |
-| [godot-3d-rendering](skills/godot-3d-rendering/SKILL.md) | Renderers, lighting, materials and graphics |
-| [godot-animation](skills/godot-animation/SKILL.md) | AnimationPlayer, AnimationTree and tweens |
-| [godot-physics](skills/godot-physics/SKILL.md) | Physics bodies, collisions and queries |
-| [godot-mobile-web](skills/godot-mobile-web/SKILL.md) | Mobile constraints, lifecycle and browser considerations |
-| [godot-export-ci](skills/godot-export-ci/SKILL.md) | Export presets, platform builds and CI |
-| [godot-performance](skills/godot-performance/SKILL.md) | Profiling, optimization and threading |
-| [godot-game-feel](skills/godot-game-feel/SKILL.md) | Player feedback, effects and responsiveness |
+| Skill | Purpose | Original source |
+| --- | --- | --- |
+| [godot-core](skills/godot-core/SKILL.md) | Engine version, API lookup, project inspection, scene edits and smoke runs | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-core) (adapted) |
+| [godot-architecture](skills/godot-architecture/SKILL.md) | Scene composition, resources, state machines and persistence | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-architecture) |
+| [godot-gdscript](skills/godot-gdscript/SKILL.md) | Typed GDScript and parser checks | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-gdscript) |
+| [godot-csharp](skills/godot-csharp/SKILL.md) | C#/.NET integration and builds | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-csharp) |
+| [godot-testing-debug](skills/godot-testing-debug/SKILL.md) | Automated tests, diagnostics and debugging | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-testing-debug) |
+| [godot-code-review](skills/godot-code-review/SKILL.md) | Evidence-based review of correctness, architecture and runtime risks | Toolbox original |
+| [godot-ui](skills/godot-ui/SKILL.md) | Control nodes, containers, themes and responsive layout | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-ui) |
+| [godot-input](skills/godot-input/SKILL.md) | Input actions, touch and controllers | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-input) |
+| [godot-2d](skills/godot-2d/SKILL.md) | 2D scenes, tilemaps and cameras | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-2d) |
+| [godot-3d-gameplay](skills/godot-3d-gameplay/SKILL.md) | 3D controllers, cameras and level structure | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-3d-gameplay) |
+| [godot-3d-rendering](skills/godot-3d-rendering/SKILL.md) | Renderers, lighting, materials and graphics | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-3d-rendering) |
+| [godot-animation](skills/godot-animation/SKILL.md) | AnimationPlayer, AnimationTree and tweens | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-animation) |
+| [godot-physics](skills/godot-physics/SKILL.md) | Physics bodies, collisions and queries | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-physics) |
+| [godot-mobile-web](skills/godot-mobile-web/SKILL.md) | Mobile constraints, lifecycle and browser considerations | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-mobile-web) |
+| [godot-export-ci](skills/godot-export-ci/SKILL.md) | Export presets, platform builds and CI | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-export-ci) |
+| [godot-performance](skills/godot-performance/SKILL.md) | Profiling, optimization and threading | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-performance) |
+| [godot-game-feel](skills/godot-game-feel/SKILL.md) | Player feedback, effects and responsiveness | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-game-feel) |
 
 ## Installation
 
@@ -85,4 +96,10 @@ README.md
 
 ## Attribution and licensing
 
-The imported Godot skills are from [EL4CTEO/godot-skills](https://github.com/EL4CTEO/godot-skills), distributed under its [MIT license](licenses/EL4CTEO-godot-skills.txt). See [SOURCES.md](SOURCES.md) for the exact revision and local changes. No repository-wide license has been selected for original toolbox content.
+The 16 imported Godot skills are distributed under the upstream [MIT license](licenses/EL4CTEO-godot-skills.txt). Copyright © 2026 EL4CTEO. Original copyright and permission notices are retained.
+
+The toolbox adapts the routing table of `godot-core` to match the available skills. The other imported files retain their upstream content. The `godot-code-review` skill is a toolbox-authored workflow, not an upstream import.
+
+See [SOURCES.md](SOURCES.md) for precise provenance, scope, revision and local changes. No repository-wide license has been selected for original toolbox content.
+
+Thanks to the upstream maintainers and contributors for making these skills available, and to the [Godot Engine community](https://github.com/godotengine/godot) and [documentation contributors](https://github.com/godotengine/godot-docs) for the engine and technical references. Godot itself is not bundled with this toolbox.
