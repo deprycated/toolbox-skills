@@ -9,7 +9,7 @@ This toolbox is a curated distribution, not the original author of the third-par
 | Original project | Author / contributors | Included skills | License |
 | --- | --- | --- | --- |
 | [EL4CTEO/godot-skills](https://github.com/EL4CTEO/godot-skills) | [EL4CTEO](https://github.com/EL4CTEO) and [contributors](https://github.com/EL4CTEO/godot-skills/graphs/contributors) | 16 Godot skills, including bundled scripts and references | [MIT](licenses/EL4CTEO-godot-skills.txt) |
-| [toolbox-skills](https://github.com/deprycated/toolbox-skills) | [deprycated](https://github.com/deprycated) | Toolbox-authored `godot-code-review` and integration | See licensing below |
+| [toolbox-skills](https://github.com/deprycated/toolbox-skills) | [deprycated](https://github.com/deprycated) | Toolbox-authored `godot-code-review`, Hindsight project memory skills and integration | See licensing below |
 
 The imported collection is pinned to [`f70997e`](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283). Please visit the original repository for the full collection, upstream updates and issue reporting.
 
@@ -39,6 +39,18 @@ Godot 4.x game development, with the imported technical collection targeting **G
 | [godot-performance](skills/godot-performance/SKILL.md) | Profiling, optimization and threading | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-performance) |
 | [godot-game-feel](skills/godot-game-feel/SKILL.md) | Player feedback, effects and responsiveness | [EL4CTEO](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283/skills/godot-game-feel) |
 
+### Hindsight project memory
+
+Reusable workflows for project-scoped agent memory, independent of language and framework.
+
+| Skill | Purpose |
+| --- | --- |
+| [hindsight-project-setup](skills/hindsight-project-setup/SKILL.md) | Portable bank configuration, project profile, safe onboarding |
+| [hindsight-project-memory](skills/hindsight-project-memory/SKILL.md) | Task-scoped recall, durable retention and provenance |
+| [hindsight-project-audit](skills/hindsight-project-audit/SKILL.md) | Incremental auditing, lifecycle reconciliation and granular migration |
+
+The setup skill includes a [bank template](skills/hindsight-project-setup/references/bank-template.json) and [project profile example](skills/hindsight-project-setup/references/project-profile.example.json). These are toolbox-authored defaults, not a live bank export. Verify the installed Hindsight schema and dry-run before applying.
+
 ## Installation
 
 Clone the toolbox and copy selected complete skill directories into a project's agent skill directory. For Oh My Pi (OMP), use `.agents/skills/` in the project root:
@@ -54,6 +66,16 @@ cp -R "$TOOLBOX"/skills/godot-* .agents/skills/
 This installs the coherent Godot collection. To install fewer skills, copy the corresponding directories by name. Keep the references and scripts with each skill; the core verification workflow expects sibling GDScript, C# and testing skills as applicable.
 
 For Claude Code, use the project's `.claude/skills/` directory instead. For Codex and other Agent Skills clients, use their documented skill discovery directory. Restart or reload the agent if necessary. Pin the toolbox checkout to a reviewed commit for reproducible installations.
+
+## Hindsight quick start
+
+Copy the three complete skill directories into the appropriate agent skill directory, for example:
+
+```sh
+cp -R "$TOOLBOX"/skills/hindsight-project-* .agents/skills/
+```
+
+Connect the agent to Hindsight separately, choose a project-scoped bank and use the setup skill to review the template and project profile. Use the memory skill for everyday repository tasks and the audit skill for approved reconciliation. Installation alone does not provision or modify a bank.
 
 ## Godot quick start
 
@@ -98,7 +120,7 @@ README.md
 
 The 16 imported Godot skills are distributed under the upstream [MIT license](licenses/EL4CTEO-godot-skills.txt). Copyright © 2026 EL4CTEO. Original copyright and permission notices are retained.
 
-The toolbox adapts the routing table of `godot-core` to match the available skills. The other imported files retain their upstream content. The `godot-code-review` skill is a toolbox-authored workflow, not an upstream import.
+The toolbox adapts the routing table of `godot-core` to match the available skills. The other imported files retain their upstream content. The `godot-code-review` and Hindsight project skills are toolbox-authored workflows, not upstream imports.
 
 See [SOURCES.md](SOURCES.md) for precise provenance, scope, revision and local changes. No repository-wide license has been selected for original toolbox content.
 
