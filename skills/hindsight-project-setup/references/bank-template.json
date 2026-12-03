@@ -1,0 +1,81 @@
+{
+  "version": "1",
+  "bank": {
+    "retain_extraction_mode": "custom",
+    "retain_mission": "Remember durable project decisions, verified architecture and behavior, explicit constraints, and reusable project-specific lessons. Do not retain routine session history, temporary paths, secrets, speculative features as implemented, or copies of source code and catalogs.",
+    "retain_custom_instructions": "Extract concise English facts with one independently maintainable claim per unit. Preserve scope, conditions and distinctions between current implementation, historical decisions and plans. Preserve provided evidence without inventing verification. Keep provenance metadata in metadata; do not extract standalone facts about audit dates, document keys, hashes or tags. Omit redundant claims. Do not reinterpret a dated snapshot as current.",
+    "enable_observations": true,
+    "observations_mission": "Consolidate durable project knowledge without promoting historical or planned facts to current state. Preserve conditions and unresolved conflicts. Avoid duplicating facts, extracting audit metadata as knowledge, and synthesizing unsupported conclusions. Prefer substantive verified facts over stale implementation guidance.",
+    "reflect_mission": "Support software engineering with relevant, evidence-backed project knowledge. Current repository source, accepted decisions and actual verification results outrank remembered summaries. Cite provenance when available; distinguish verified implementation, historical experience, plans and uncertainty. Do not claim access to source code or executed tests without evidence.",
+    "disposition_skepticism": 4,
+    "disposition_literalism": 4,
+    "disposition_empathy": 2,
+    "recall_include_chunks": false,
+    "recall_prefer_observations": false,
+    "recall_max_tokens": 3000
+  },
+  "directives": [
+    {
+      "name": "Evidence precedence",
+      "priority": 100,
+      "content": "Use memories as leads, not proof of current implementation. Prefer current source and accepted repository decisions; report missing or contradictory evidence rather than inventing a resolution."
+    },
+    {
+      "name": "Temporal scope",
+      "priority": 90,
+      "content": "Keep historical decisions, plans and current implementation distinct. Never treat a remembered PR as merged or tests as passed unless supported by evidence."
+    },
+    {
+      "name": "Concise project recall",
+      "priority": 50,
+      "content": "Return only relevant durable facts with source pointers when available. Do not treat generated observations or mental models as independent evidence."
+    }
+  ],
+  "mental_models": [
+    {
+      "id": "technical-architecture",
+      "name": "Technical architecture",
+      "source_query": "Summarize durable project architecture, ownership, boundaries, invariants, verification and operational constraints from verified facts. Prefer active canonical facts. Separate current implementation from historical and planned work, preserve rationale, omit volatile details and identify unresolved conflicts. Do not invent source verification.",
+      "max_tokens": 1600,
+      "trigger": {
+        "mode": "full",
+        "fact_types": [
+          "world",
+          "experience"
+        ],
+        "exclude_mental_models": true,
+        "refresh_after_consolidation": false
+      }
+    },
+    {
+      "id": "product-decisions",
+      "name": "Product decisions",
+      "source_query": "Summarize explicit product direction, behavior invariants, user-approved constraints and their rationale. Separate current verified behavior from proposals and historical decisions; omit mutable catalog values, speculative philosophy and superseded details.",
+      "max_tokens": 1200,
+      "trigger": {
+        "mode": "full",
+        "fact_types": [
+          "world",
+          "experience"
+        ],
+        "exclude_mental_models": true,
+        "refresh_after_consolidation": false
+      }
+    },
+    {
+      "id": "engineering-practices",
+      "name": "Engineering practices",
+      "source_query": "Summarize durable project-specific engineering rules and lessons, including validation, testing and release constraints. Distinguish rules from temporary workarounds and verified results from claims. Prefer active sourced facts and flag contradictions.",
+      "max_tokens": 1200,
+      "trigger": {
+        "mode": "full",
+        "fact_types": [
+          "world",
+          "experience"
+        ],
+        "exclude_mental_models": true,
+        "refresh_after_consolidation": false
+      }
+    }
+  ]
+}
