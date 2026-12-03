@@ -14,3 +14,12 @@
 ## Toolbox-authored skill
 
 - `godot-code-review`: local review workflow, not a verbatim third-party import. References the Godot documentation and the installed core/implementation skills.
+
+## Playwright-BDD
+
+- Upstream: https://github.com/vitalets/playwright-bdd
+- Pinned revision: [45e2163247bb92ef6b6a253d9ef88ae15b9abb61](https://github.com/vitalets/playwright-bdd/tree/45e2163247bb92ef6b6a253d9ef88ae15b9abb61/skills/playwright-bdd).
+- License: MIT; original copyright and permission notice in [licenses/vitalets-playwright-bdd.txt](licenses/vitalets-playwright-bdd.txt) and the installed skill directory.
+- Scope: adapted `playwright-bdd` skill; no framework code, dependencies or test harness imported.
+- Local adaptation: reusable version of the [LoamFall workflow](https://github.com/deprycated/loamfall/pull/315), with local locked tooling, mandatory step export and reuse, safe backend fixtures, scenario approval, focused execution and installed-device acceptance for mobile targets. Project-specific origins, commands and fixture implementations remain in the project.
+- Validation: source and repository path review only; agent discovery and test execution not run.
