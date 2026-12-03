@@ -1,0 +1,32 @@
+{
+  "bank_id": "project-example",
+  "repository": "owner/repository",
+  "canonical_branch": "main",
+  "language": "en",
+  "instruction_paths": [
+    "AGENTS.md",
+    "RULES.md",
+    "ARCHITECTURE.md"
+  ],
+  "topic_paths": {
+    "architecture": [
+      "ARCHITECTURE.md",
+      "docs/adr/"
+    ],
+    "api": [
+      "src/api/",
+      "tests/api/"
+    ],
+    "verification": [
+      ".github/workflows/",
+      "tests/"
+    ]
+  },
+  "verification_commands": [],
+  "audit": {
+    "incremental": "weekly",
+    "full": "monthly",
+    "default_mode": "read-only",
+    "checkpoint_path": ".local/hindsight-audit/checkpoint.json"
+  }
+}
