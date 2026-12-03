@@ -4,16 +4,23 @@ A curated collection of reusable [Agent Skills](https://agentskills.io/) for sof
 
 ## Credits and upstream projects
 
-This toolbox is a curated distribution, not the original author of the third-party skills. Credit for the imported Godot instructions, examples and verification helpers belongs to their upstream maintainers and contributors.
+This toolbox is a curated distribution, not the original author of the third-party skills. Credit for the imported Godot and Playwright-BDD instructions, examples and verification helpers belongs to their upstream maintainers and contributors.
 
 | Original project | Author / contributors | Included skills | License |
 | --- | --- | --- | --- |
 | [EL4CTEO/godot-skills](https://github.com/EL4CTEO/godot-skills) | [EL4CTEO](https://github.com/EL4CTEO) and [contributors](https://github.com/EL4CTEO/godot-skills/graphs/contributors) | 16 Godot skills, including bundled scripts and references | [MIT](licenses/EL4CTEO-godot-skills.txt) |
+| [vitalets/playwright-bdd](https://github.com/vitalets/playwright-bdd) | [Vitaliy Potapov](https://github.com/vitalets) and contributors | Adapted `playwright-bdd` | [MIT](licenses/vitalets-playwright-bdd.txt) |
 | [toolbox-skills](https://github.com/deprycated/toolbox-skills) | [deprycated](https://github.com/deprycated) | Toolbox-authored `godot-code-review` and integration | See licensing below |
 
 The imported collection is pinned to [`f70997e`](https://github.com/EL4CTEO/godot-skills/tree/f70997e613723fffd6048efaa4698f6c74a38283). Please visit the original repository for the full collection, upstream updates and issue reporting.
 
 ## Skill catalog
+
+### Programming and testing
+
+| Skill | Purpose | Original source |
+| --- | --- | --- |
+| [playwright-bdd](skills/playwright-bdd/SKILL.md) | BDD-first development, scenario approval, step discovery and reuse, backend fixtures, focused target-platform E2E tests | [vitalets/playwright-bdd](https://github.com/vitalets/playwright-bdd/tree/45e2163247bb92ef6b6a253d9ef88ae15b9abb61/skills/playwright-bdd) (adapted) |
 
 ### Godot
 
@@ -53,6 +60,14 @@ cp -R "$TOOLBOX"/skills/godot-* .agents/skills/
 
 This installs the coherent Godot collection. To install fewer skills, copy the corresponding directories by name. Keep the references and scripts with each skill; the core verification workflow expects sibling GDScript, C# and testing skills as applicable.
 
+For Playwright-BDD alone, copy the complete skill directory:
+
+```sh
+cp -R "$TOOLBOX"/skills/playwright-bdd .agents/skills/
+```
+
+The skill uses the project's existing package manager, fixtures and test launcher; it does not install Playwright-BDD or create a backend harness. For installed Capacitor apps, use project-specific device fixtures and the real APK.
+
 For Claude Code, use the project's `.claude/skills/` directory instead. For Codex and other Agent Skills clients, use their documented skill discovery directory. Restart or reload the agent if necessary. Pin the toolbox checkout to a reviewed commit for reproducible installations.
 
 ## Godot quick start
@@ -81,6 +96,7 @@ skills/
     scripts/     # optional
 licenses/
   EL4CTEO-godot-skills.txt
+  vitalets-playwright-bdd.txt
 SOURCES.md
 README.md
 ```
@@ -97,6 +113,8 @@ README.md
 ## Attribution and licensing
 
 The 16 imported Godot skills are distributed under the upstream [MIT license](licenses/EL4CTEO-godot-skills.txt). Copyright © 2026 EL4CTEO. Original copyright and permission notices are retained.
+
+The adapted Playwright-BDD skill is distributed under the upstream [MIT license](licenses/vitalets-playwright-bdd.txt), copyright © 2023 Vitaliy Potapov. Its complete skill directory also contains the license for standalone installation.
 
 The toolbox adapts the routing table of `godot-core` to match the available skills. The other imported files retain their upstream content. The `godot-code-review` skill is a toolbox-authored workflow, not an upstream import.
 
